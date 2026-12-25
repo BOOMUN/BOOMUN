@@ -41,6 +41,4 @@
 
 #### Contact & Inquiries · 项目定制与合作联系
 
-- **Showcase & Cases / 线上作品展厅**：[https://showcase.coolsmartaihk.com](https://showcase.coolsmartaihk.com)
-- **Organization / 所属团队**：[@coolsmartai](https://github.com/coolsmartai)
-- **Email / 合作邮箱**：[unboom5@gmail.com](mailto:unboom5@gmail.com)
+- **Email / 商务合作与项目咨询**：[unboom5@gmail.com](mailto:unboom5@gmail.com)
