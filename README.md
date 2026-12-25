@@ -1,12 +1,10 @@
-### BOOMUN · Tech Lead @coolsmartai
+### BOOMUN · AI Full-Stack Architect
 
-**AI Full-Stack Architect & Systems Delivery Lead** · Hong Kong  
-**CoolSMART AI 核心技术负责人 · AI 全栈架构师与企业级系统交付**
+**AI Full-Stack Architect & Systems Delivery Lead** · Hong Kong · *Former Tech Lead, CoolSMART AI*  
+**AI 全栈架构师与企业级系统交付** · 中国香港 · *曾任 CoolSMART AI 核心技术负责人*
 
 > Building production-grade AI Agents, MCP ecosystems, enterprise ERP & commerce backbones, and high-craft web systems.  
 > 专注生产级 AI 智能体、MCP 工具生态、企业级 ERP / 电商中台、自动化系统与高质感 Web 工程交付。
-
-**Selected Showcase & Brand Film / 线上作品展厅与部门宣传片：** [showcase.coolsmartaihk.com](https://showcase.coolsmartaihk.com)
 
 ---
 
@@ -23,8 +21,8 @@
 
 #### Selected Production Track Record · 代表落地领域
 
-*Client codebases remain private; interactive visual case studies are available on the live showcase.*  
-*以下商业项目源码严格保密，完整界面案例与产品演示见线上展厅。*
+*Commercial codebases remain private; feel free to reach out via [unboom5@gmail.com](mailto:unboom5@gmail.com) for architecture details or project inquiries.*  
+*商业项目源码严格保密，如需了解架构方案、案例演示或洽谈定制开发，欢迎邮件联系 [unboom5@gmail.com](mailto:unboom5@gmail.com)。*
 
 - **Omnichannel Retail & Finance Ops / 全渠道零售电商与财务对账中台** — Multi-store daily settlement & reconciliation center, OpenAPI 3.1 analytics gateway, live MCP audit tooling, and zero-downtime production deployments.
 - **Enterprise Travel Platform Hardening / 旅游综合平台全端优化与安全加固** — WeChat MiniProgram core package slimming (-34.7%), PC & API latency speedups, and P0-grade JWT / RBAC & financial transaction row-locking hardening.
